@@ -57,45 +57,7 @@ const Skills = () => {
               </div>
 
 
-                <div className="flex gap-4 mt-4">
-                <a
-                    href="https://art-gallery.infinityfree.io"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-lime-400 hover:underline"
-                >
-                    Live Demo ↗
-                </a>
 
-                <a
-                    href="https://github.com/shristirai765/ArtGallery.git"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-lime-400 hover:underline"
-                >
-                    Source Code ↗
-                </a>
-                </div>
-                
-                <div className="flex gap-4 mt-4">
-                <a
-                    href="https://team-14-client-alvt.onrender.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-lime-400 hover:underline"
-                >
-                    Live Demo ↗
-                </a>
-
-                <a
-                    href="https://github.com/shristirai765/team_14_client.git"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-lime-400 hover:underline"
-                >
-                    Source Code ↗
-                </a>
-                </div>
 
 
             </div>

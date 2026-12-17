@@ -1,14 +1,17 @@
 import React from 'react'
 
-const projects =[
-    {
+
+const projects = [
+  {
     number: "01",
-    title: "Smart Notes",
+    title: "Ecommerce",
     category: "Web Application",
     description:
-      "An OCR-based digital note management system that extracts text from note images, allows editing, and organizes notes digitally.",
-    technologies: ["React", "Node.js", "Express", "MongoDB", "Tesseract.js"],
+      "An ecommerce website for mix products i.e beauty, tech, vehicles",
+    technologies: ["React", "Node.js", "Express", "MongoDB"],
     icon: "📝",
+    live: "https://team-14-client-alvt.onrender.com/",
+    github: "https://github.com/shristirai765/team_14_client",
   },
   {
     number: "02",
@@ -18,6 +21,8 @@ const projects =[
       "An Android gallery application for organizing artwork and photos with features such as favorites, albums, and image management.",
     technologies: ["Kotlin", "Android Studio", "Room Database"],
     icon: "🎨",
+    live: "",
+    github: "https://github.com/shristirai765/ArtGallery",
   },
   {
     number: "03",
@@ -27,9 +32,11 @@ const projects =[
       "A medicine reminder and health tracker application for managing medicines, schedules, reminders, and health records.",
     technologies: ["Kotlin", "SQLite", "Android Studio"],
     icon: "💊",
+    live: "",
+    github: "",
   },
+];
 
-]
 const Projects = () => {
 
   return (
@@ -107,6 +114,31 @@ const Projects = () => {
                 <span className="text-xl font-bold">&lt;/&gt;</span>
                   
               </div>
+              
+                <div className="flex flex-wrap gap-4 mt-4">
+                {project.live && (
+                    <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lime-400 hover:underline"
+                    >
+                    Live Demo ↗
+                    </a>
+                )}
+
+                {project.github && (
+                    <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lime-400 hover:underline"
+                    >
+                    Source Code ↗
+                    </a>
+                )}
+                </div>
+
 
             </article>
           ))}
