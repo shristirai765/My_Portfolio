@@ -9,7 +9,6 @@ const projects = [
     description:
       "An ecommerce website for mix products i.e beauty, tech, vehicles",
     technologies: ["React", "Node.js", "Express", "MongoDB"],
-    icon: "📝",
     live: "https://team-14-client-alvt.onrender.com/",
     github: "https://github.com/shristirai765/team_14_client",
   },
@@ -20,8 +19,7 @@ const projects = [
     description:
       "An Android gallery application for organizing artwork and photos with features such as favorites, albums, and image management.",
     technologies: ["Kotlin", "Android Studio", "Room Database"],
-    icon: "🎨",
-    live: "",
+    live: "https://art-gallery.infinityfree.io/",
     github: "https://github.com/shristirai765/ArtGallery",
   },
   {
@@ -31,7 +29,6 @@ const projects = [
     description:
       "A medicine reminder and health tracker application for managing medicines, schedules, reminders, and health records.",
     technologies: ["Kotlin", "SQLite", "Android Studio"],
-    icon: "💊",
     live: "",
     github: "",
   },
