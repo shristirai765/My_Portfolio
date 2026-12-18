@@ -12,11 +12,11 @@ const Skills = () => {
     },
     {
       title: "Database",
-      skills: ["MySQL", "MongoDB", "SQLite", "Room Database"],
+      skills: ["MySQL", "MongoDB", "SQLite"],
     },
     {
       title: "Programming & Tools",
-      skills: ["C", "C++", "Kotlin", "Git", "GitHub", "Android Studio"],
+      skills: ["C", "C#", "Kotlin", "Java", "Git", "GitHub", "Android Studio", "XAMPP"],
     },
   ];
 
