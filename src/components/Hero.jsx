@@ -24,7 +24,7 @@ const Hero = () => {
         </h1>
 
         <h2 className="mt-6 text-xl font-medium text-zinc-300">
-          Aspiring Software Developer
+          Aspiring Full-Stack Developer
         </h2>
 
         <p className="mt-6 max-w-lg text-base leading-8 text-zinc-400">

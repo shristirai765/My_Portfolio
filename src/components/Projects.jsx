@@ -1,4 +1,3 @@
-import React from 'react'
 
 
 const projects = [
@@ -15,7 +14,7 @@ const projects = [
   {
     number: "02",
     title: "MyArtGallery",
-    category: "Android Application",
+    category: "Web Application",
     description:
       "An Android gallery application for organizing artwork and photos with features such as favorites, albums, and image management.",
     technologies: ["Kotlin", "Android Studio", "Room Database"],
